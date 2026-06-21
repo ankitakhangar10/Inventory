@@ -1,0 +1,12 @@
+C:\projects\SmartInventoryERP\SmartInventory.Domain\bin\Debug\net10.0\SmartInventory.Domain.deps.json
+C:\projects\SmartInventoryERP\SmartInventory.Domain\bin\Debug\net10.0\SmartInventory.Domain.dll
+C:\projects\SmartInventoryERP\SmartInventory.Domain\bin\Debug\net10.0\SmartInventory.Domain.pdb
+C:\projects\SmartInventoryERP\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\projects\SmartInventoryERP\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.AssemblyInfoInputs.cache
+C:\projects\SmartInventoryERP\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.AssemblyInfo.cs
+C:\projects\SmartInventoryERP\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.csproj.CoreCompileInputs.cache
+C:\projects\SmartInventoryERP\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.dll
+C:\projects\SmartInventoryERP\SmartInventory.Domain\obj\Debug\net10.0\refint\SmartInventory.Domain.dll
+C:\projects\SmartInventoryERP\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.pdb
+C:\projects\SmartInventoryERP\SmartInventory.Domain\obj\Debug\net10.0\ref\SmartInventory.Domain.dll
+C:\projects\SmartInventoryERP\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.sourcelink.json
